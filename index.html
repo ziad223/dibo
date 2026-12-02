@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة الديبو للصناعة والتجارة | Al-Dibo Brand — كل الصحة .. كل الطعم</title>
+  <meta name="description" content="شركة الديبو للصناعة والتجارة (ماركة الديبو منذ 1990) — منتجات غذائية سورية فاخرة: أرز بسمتي غولدن، أرز مصري وإسباني وصيني، زيت دوار الشمس النقي، سمن نباتي نقي، حبوب وبقوليات معقمة." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <!-- Google Fonts: Cairo (Display) + IBM Plex Sans Arabic (Body) + Plus Jakarta Sans (Latin accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dibo: {
+              crimson: '#D92328',
+              crimsonDark: '#B3181D',
+              forest: '#0F3822',
+              forestLight: '#175232',
+              gold: '#C69749',
+              goldLight: '#DFB66B',
+              cream: '#FAF7F2',
+              sand: '#F2ECE1'
+            }
+          },
+          fontFamily: {
+            display: ['Cairo', 'IBM Plex Sans Arabic', 'sans-serif'],
+            sans: ['IBM Plex Sans Arabic', 'Cairo', 'sans-serif'],
+            latin: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="bg-dibo-cream text-stone-900 antialiased selection:bg-dibo-crimson selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-dibo-forest text-amber-50/90 text-xs sm:text-sm py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-dibo-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-4.35 7-10a7 7 0 1 0-14 0c0 5.65 7 10 7 10z" />
+            <circle cx="12" cy="11" r="2.5" />
+          </svg>
+          سوريا - اللاذقية، المنطقة الصناعية الجديدة
+        </span>
+        <span class="hidden md:inline-block text-white/30">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-dibo-goldLight font-semibold">
+          منذ عام 1990 — كل الصحة .. كل الطعم
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="tel:+963932985555" dir="ltr" class="hover:text-dibo-goldLight transition-colors font-latin font-medium">
+          +963 932 985 555
+        </a>
+        <span class="text-white/30 hidden sm:inline">|</span>
+        <a href="mailto:aldebo.trade045@gmail.com" class="hidden sm:inline hover:text-dibo-goldLight transition-colors font-latin">
+          aldebo.trade045@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header id="main-navbar" class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-stone-200/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <img
+            src="images/logo.png"
+            alt="شعار ماركة الديبو 1990"
+            class="h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
+          <div class="hidden sm:block">
+            <p class="font-display font-extrabold text-lg text-stone-900 leading-tight">شركة الديبو</p>
+            <p class="text-xs font-semibold text-dibo-gold tracking-wide">للصناعة والتجارة • منذ 1990</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-stone-700">
+          <a href="#hero" class="hover:text-dibo-crimson transition-colors">الرئيسية</a>
+          <a href="#about" class="hover:text-dibo-crimson transition-colors">عن الشركة</a>
+          <a href="#products" class="hover:text-dibo-crimson transition-colors">منتجاتنا</a>
+          <a href="#family-showcase" class="hover:text-dibo-crimson transition-colors">معايير الجودة</a>
+          <a href="#reels" class="hover:text-dibo-crimson transition-colors">الريلزات</a>
+          <a href="#contact" class="hover:text-dibo-crimson transition-colors">تواصل معنا</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://wa.me/963932985555"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-dibo-crimson hover:bg-dibo-crimsonDark text-white text-sm font-bold shadow-sm hover:shadow-md transition-all"
+          >
+            <span>اطلب عرض سعر</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl border border-stone-200 text-stone-700 hover:bg-stone-100 transition-colors"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-stone-200 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#hero" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">الرئيسية</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">عن الشركة</a>
+      <a href="#products" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">منتجاتنا</a>
+      <a href="#family-showcase" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">معايير الجودة</a>
+      <a href="#reels" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">الريلزات</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-stone-800 hover:bg-dibo-sand">تواصل معنا</a>
+      <div class="pt-2">
+        <a
+          href="https://wa.me/963932985555"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-dibo-crimson text-white font-bold"
+        >
+          تواصل عبر واتساب
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden bg-gradient-to-bl from-dibo-forest via-[#124229] to-[#0A2918] text-white">
+      <!-- Subtle decorative backdrop -->
+      <div class="absolute inset-0 gingham-strip opacity-40 pointer-events-none"></div>
+      <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-dibo-gold/15 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-dibo-crimson/20 blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Hero Content -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-dibo-gold/40 backdrop-blur-sm">
+              <span class="w-2 h-2 rounded-full bg-dibo-goldLight"></span>
+              <span class="text-xs sm:text-sm font-bold text-amber-100">
+                ماركة مسجلة منذ 1990 • شركة الديبو للصناعة والتجارة
+              </span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-black leading-[1.2] tracking-tight">
+              أصالة الغذاء السوري..
+              <span class="block text-dibo-goldLight mt-2">كل الصحة .. كل الطعم</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-stone-200/95 leading-relaxed max-w-xl">
+              أكثر من ثلاثة عقود من الريادة في انتقاء وتعبئة أرقى المنتجات الغذائية؛ من الأرز البسمتي الهندي 1121 والأرز المصري الفاخر إلى زيت دوار الشمس النقي والسمن النباتي والبقوليات المعقمة وفق المواصفات القياسية السورية.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#products"
+                class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-dibo-crimson hover:bg-dibo-crimsonDark text-white font-bold text-base shadow-lg shadow-red-950/30 transition-all hover:-translate-y-0.5"
+              >
+                <span>استكشف تشكيلتنا الكاملة</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition-all"
+              >
+                <span>طلبات الجملة والتوزيع</span>
+              </a>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-black text-dibo-goldLight">1990</p>
+                <p class="text-xs sm:text-sm text-stone-300 mt-0.5">خبرة متوارثة منذ</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-black text-white">+9</p>
+                <p class="text-xs sm:text-sm text-stone-300 mt-0.5">أصناف غذائية فاخرة</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl sm:text-3xl font-black text-dibo-goldLight">100%</p>
+                <p class="text-xs sm:text-sm text-stone-300 mt-0.5">نخب أول مضمون</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Showcase -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-3xl overflow-hidden border-2 border-dibo-gold/40 shadow-2xl bg-dibo-forestLight">
+              <img
+                src="images/7.jpeg"
+                alt="تشكيلة منتجات شركة الديبو - وكبرت عيلتنا"
+                class="w-full h-auto object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent pointer-events-none"></div>
+              <div class="absolute bottom-4 right-4 left-4 flex items-center justify-between gap-3">
+                <div class="bg-white/95 backdrop-blur-md text-stone-900 px-4 py-2.5 rounded-2xl shadow-lg">
+                  <p class="text-xs font-bold text-dibo-crimson">All Health .. All Taste</p>
+                  <p class="text-sm font-extrabold">أرز • زيوت • سمن • بقوليات</p>
+                </div>
+                <img
+                  src="images/logo.png"
+                  alt="ختم ماركة الديبو"
+                  class="w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-xl bg-white/90 rounded-2xl p-1.5"
+                />
+              </div>
+            </div>
+
+            <!-- Floating secondary product card -->
+            <div class="hidden sm:flex items-center gap-3 absolute -bottom-6 -right-6 bg-white text-stone-900 p-3 rounded-2xl shadow-xl border border-dibo-gold/40 max-w-xs">
+              <img
+                src="images/4.jpeg"
+                alt="زيت دوار الشمس النقي الديبو"
+                class="w-16 h-16 rounded-xl object-cover shrink-0"
+              />
+              <div>
+                <p class="text-xs font-bold text-dibo-forest">نقاء طبيعي 100%</p>
+                <p class="text-sm font-extrabold leading-snug">زيت دوار الشمس النقي</p>
+                <p class="text-[11px] text-stone-500 font-latin">Sun Flower Oil</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Heritage & Quality Pillars -->
+    <section id="about" class="py-16 sm:py-24 bg-dibo-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Story Image Frame -->
+          <div class="lg:col-span-5 reveal">
+            <div class="relative rounded-3xl overflow-hidden bg-white p-4 shadow-xl border border-dibo-gold/30">
+              <div class="rounded-2xl overflow-hidden bg-dibo-sand">
+                <img
+                  src="images/4.jpeg"
+                  alt="زيت دوار الشمس النقي من شركة الديبو"
+                  class="w-full h-[380px] sm:h-[430px] object-cover"
+                />
+              </div>
+              <div class="mt-4 flex items-center justify-between px-2">
+                <div>
+                  <p class="font-display font-extrabold text-stone-900">شركة الديبو للصناعة والتجارة</p>
+                  <p class="text-xs text-stone-500">ماركة مسجلة • رقم الملكية 154287</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-dibo-forest text-dibo-goldLight text-xs font-bold">
+                  اللاذقية • سوريا
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story Text & 4 Pillars -->
+          <div class="lg:col-span-7 space-y-7 reveal">
+            <div>
+              <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-dibo-crimson bg-dibo-crimson/10 px-3.5 py-1.5 rounded-full mb-3">
+                قصتنا وهويتنا منذ 1990
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-black text-stone-900 leading-tight">
+                من قلب اللاذقية إلى كل مائدة عربية..
+                <span class="text-dibo-forest block mt-1">جودة نخب أول لا تقبل المساومة</span>
+              </h2>
+              <p class="mt-4 text-base sm:text-lg text-stone-600 leading-relaxed">
+                انطلقت شركة الديبو للصناعة والتجارة عام 1990 برؤية واضحة: تقديم منتجات غذائية أساسية تجمع بين النقاء الطبيعي والمذاق الأصيل. نعمل في المنطقة الصناعية الجديدة باللاذقية باستخدام أحدث الآلات الإلكترونية في الفرز والتعبئة الآلية لضمان وصول كل عبوة بأعلى معايير السلامة الغذائية.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-dibo-forest/10 text-dibo-forest flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-extrabold text-stone-900 text-lg mb-1">منتجات نخب أول</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">
+                  انتقاء دقيق لأجود المحاصيل من الأرز البسمتي والمصري والإسباني والحبوب الطبيعية.
+                </p>
+              </div>
+
+              <div class="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-dibo-crimson/10 text-dibo-crimson flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-extrabold text-stone-900 text-lg mb-1">تعبئة إلكترونية معقمة</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">
+                  معبأ بأحدث الآلات الإلكترونية لضمان التعقيم الكامل وحفظ القيمة الغذائية.
+                </p>
+              </div>
+
+              <div class="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-[#9B6E24] flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-extrabold text-stone-900 text-lg mb-1">صلاحية وثبات جودة</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">
+                  تغليف محكم يحافظ على الطزاجة والنكهة، مع تتبع دقيق لتواريخ الإنتاج والانتهاء.
+                </p>
+              </div>
+
+              <div class="bg-white p-5 rounded-2xl border border-stone-200/80 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-dibo-forest/10 text-dibo-forest flex items-center justify-center mb-3">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-extrabold text-stone-900 text-lg mb-1">المواصفات القياسية السورية</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">
+                  إنتاج وتصنيع ملتزم بالكامل بالمواصفات القياسية السورية المعتمدة.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Catalog Section -->
+    <section id="products" class="py-16 sm:py-24 bg-dibo-sand/70 border-y border-stone-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+          <span class="inline-block text-xs font-extrabold text-dibo-crimson bg-dibo-crimson/10 px-4 py-1.5 rounded-full mb-3">
+            كتالوج منتجات ماركة الديبو
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-stone-900">
+            منتجات الديبو الفاخرة
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-stone-600">
+            اختر التصنيف لاستعراض جميع منتجاتنا بالاسم الرسمي والمواصفات المعتمدة على كل عبوة.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10 reveal" role="tablist" aria-label="تصنيفات المنتجات">
+          <button
+            type="button"
+            data-filter="all"
+            class="px-5 py-2.5 rounded-full text-sm font-bold bg-[#D92328] text-white shadow-md transition-all cursor-pointer"
+          >
+            جميع المنتجات (9)
+          </button>
+          <button
+            type="button"
+            data-filter="rice"
+            class="px-5 py-2.5 rounded-full text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-[#C69749] transition-all cursor-pointer"
+          >
+            الأرز الفاخر
+          </button>
+          <button
+            type="button"
+            data-filter="oils"
+            class="px-5 py-2.5 rounded-full text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-[#C69749] transition-all cursor-pointer"
+          >
+            الزيوت والسمن
+          </button>
+          <button
+            type="button"
+            data-filter="grains"
+            class="px-5 py-2.5 rounded-full text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-[#C69749] transition-all cursor-pointer"
+          >
+            الحبوب والبقوليات
+          </button>
+          <button
+            type="button"
+            data-filter="bundles"
+            class="px-5 py-2.5 rounded-full text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-[#C69749] transition-all cursor-pointer"
+          >
+            التشكيلات والعروض
+          </button>
+        </div>
+
+        <!-- Dynamic Products Grid -->
+        <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Populated dynamically from assets/js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Spotlight Banner -->
+    <section id="family-showcase" class="py-16 sm:py-20 bg-dibo-forest text-white relative overflow-hidden">
+      <div class="absolute inset-0 gingham-strip opacity-30 pointer-events-none"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 space-y-5 reveal">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-dibo-gold/20 border border-dibo-gold/50 text-dibo-goldLight text-xs font-bold">
+              التكامل الغذائي للمطبخ السوري
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-black leading-tight">
+              "وكبرت عيلتنا"..
+              <span class="block text-dibo-goldLight mt-1">كل أساسيات سفرتك تحت علامة واحدة</span>
+            </h2>
+            <p class="text-stone-200 text-base sm:text-lg leading-relaxed">
+              من أرز بسمتي هندي غولدن 1121 والأرز المصري والإسباني والصيني، إلى زيت دوار الشمس النقي الخالي من الكوليسترول، والسمن النباتي النقي، والحبوب والبقوليات المعقمة — نوفر للتجار والمستهلكين ثقة ممتدة منذ عام 1990.
+            </p>
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                <p class="font-display font-extrabold text-dibo-goldLight text-lg">توريد تجاري وجملة</p>
+                <p class="text-xs sm:text-sm text-stone-200 mt-1">تغطية منتظمة للموزعين والأسواق الكبرى بعبوات 1 كغ و10 كغ.</p>
+              </div>
+              <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                <p class="font-display font-extrabold text-dibo-goldLight text-lg">أحدث خطوط التعبئة</p>
+                <p class="text-xs sm:text-sm text-stone-200 mt-1">جودة ثابتة وتغليف محكم يحافظ على النكهة والصحة.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 reveal">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl overflow-hidden border border-white/20 shadow-lg bg-white">
+                <img src="images/6.jpeg" alt="حبوب وبقوليات الديبو عالية الجودة" class="w-full h-56 object-cover" />
+                <div class="p-3.5 text-stone-900">
+                  <p class="font-display font-extrabold text-sm">حبوب وبقوليات عالية الجودة</p>
+                  <p class="text-xs text-stone-500 font-latin">Grains and Legumes</p>
+                </div>
+              </div>
+              <div class="rounded-2xl overflow-hidden border border-white/20 shadow-lg bg-white">
+                <img src="images/9.jpeg" alt="تشكيلة الأرز الإسباني والمصري والصيني" class="w-full h-56 object-contain p-2 bg-white" />
+                <div class="p-3.5 text-stone-900 border-t border-stone-100">
+                  <p class="font-display font-extrabold text-sm">أرز إسباني • مصري • صيني</p>
+                  <p class="text-xs text-stone-500 font-latin">Spanish • Egyptian • Chinese Rice</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reels Showcase Section -->
+    <section id="reels" class="py-16 sm:py-24 bg-gradient-to-b from-dibo-sand/80 to-dibo-cream border-b border-stone-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 text-xs font-extrabold text-dibo-crimson bg-dibo-crimson/10 px-4 py-1.5 rounded-full mb-3">
+              <span class="w-2 h-2 rounded-full bg-dibo-crimson animate-pulse"></span>
+              ريلزات شركة الديبو • Facebook Reels
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-black text-stone-900 leading-tight">
+              لقطات حية من معارضنا ومنتجاتنا
+            </h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600">
+              شاهد أحدث مقاطع الفيديو القصيرة لشركة الديبو للصناعة والتجارة — اضغط على أي ريلز لتشغيله مباشرة.
+            </p>
+          </div>
+
+          <a
+            href="https://www.facebook.com/profile.php?id=100063736735954"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 self-start md:self-auto px-5 py-3 rounded-2xl bg-[#1877F2] hover:bg-[#1465CE] text-white text-sm font-bold shadow-sm hover:shadow-md transition-all shrink-0"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z" />
+            </svg>
+            <span>تابع جميع الريلزات على فيسبوك</span>
+          </a>
+        </div>
+
+        <!-- 5-Card Vertical Reels Grid -->
+        <div id="reels-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5 reveal">
+          <!-- Populated dynamically from assets/js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Social Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-dibo-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <span class="inline-block text-xs font-extrabold text-dibo-crimson bg-dibo-crimson/10 px-4 py-1.5 rounded-full mb-3">
+            خدمة العملاء وطلبات الجملة
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-stone-900">
+            تواصل مع شركة الديبو
+          </h2>
+          <p class="mt-3 text-base text-stone-600">
+            يسعدنا تواصلكم لطلبات الوكالات التجارية، الجملة، التصدير، أو الاستفسار عن أي من منتجاتنا.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Contact Info Cards -->
+          <div class="lg:col-span-5 space-y-4 reveal">
+            <div class="bg-white p-6 rounded-3xl border border-stone-200/80 shadow-sm space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-dibo-crimson/10 text-dibo-crimson flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold text-stone-500">الهاتف والواتساب المباشر</p>
+                  <a href="tel:+963932985555" dir="ltr" class="inline-block font-latin text-lg font-extrabold text-stone-900 hover:text-dibo-crimson transition-colors mt-0.5">
+                    +963 932 985 555
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 pt-4 border-t border-stone-100">
+                <div class="w-12 h-12 rounded-2xl bg-dibo-forest/10 text-dibo-forest flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-stone-500">البريد الإلكتروني الرسمي</p>
+                  <a href="mailto:aldebo.trade045@gmail.com" class="block font-latin text-base font-bold text-stone-900 hover:text-dibo-crimson transition-colors break-all mt-0.5">
+                    aldebo.trade045@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 pt-4 border-t border-stone-100">
+                <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-[#9B6E24] flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold text-stone-500">المقر الرئيسي والمصنع</p>
+                  <p class="text-base font-bold text-stone-900 mt-0.5">
+                    سوريا - اللاذقية، المنطقة الصناعية الجديدة
+                  </p>
+                </div>
+              </div>
+
+              <!-- Social Links -->
+              <div class="pt-4 border-t border-stone-100">
+                <p class="text-xs font-bold text-stone-500 mb-3">تابعنا على منصات التواصل الاجتماعي</p>
+                <div class="flex flex-wrap gap-3">
+                  <a
+                    href="https://www.facebook.com/profile.php?id=100063736735954"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#1877F2]/10 hover:bg-[#1877F2] text-[#1877F2] hover:text-white font-bold text-sm transition-colors"
+                  >
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z" />
+                    </svg>
+                    <span>فيسبوك الديبو</span>
+                  </a>
+
+                  <a
+                    href="https://www.instagram.com/aldibo1990?fbclid=IwY2xjawV88UVleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQzZHR3RlNhbG1jSzdCU05zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfsK5-M9SzpEMfE4GeLRwfKlzAddjD0yj9cbNVIezwfE510fm8QeQ8JF0rsA0_aem_9Fhvq9y-gSvPwxrKGKzLRg"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-pink-600/10 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-pink-600 hover:to-purple-600 text-pink-700 hover:text-white font-bold text-sm transition-all"
+                  >
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.8A3.95 3.95 0 003.8 7.75v8.5a3.95 3.95 0 003.95 3.95h8.5a3.95 3.95 0 003.95-3.95v-8.5a3.95 3.95 0 00-3.95-3.95h-8.5zM17.25 5.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.8a3.2 3.2 0 100 6.4 3.2 3.2 0 000-6.4z" />
+                    </svg>
+                    <span>إنستغرام @aldibo1990</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inquiry Form -->
+          <div class="lg:col-span-7 reveal">
+            <form id="inquiry-form" class="bg-white p-6 sm:p-8 rounded-3xl border border-stone-200/80 shadow-sm space-y-5">
+              <div class="flex items-center justify-between gap-2 pb-4 border-b border-stone-100">
+                <div>
+                  <h3 class="font-display text-xl sm:text-2xl font-extrabold text-stone-900">أرسل استفسارك أو طلب عرض السعر</h3>
+                  <p class="text-sm text-stone-500 mt-0.5">سيتم توجيه رسالتك مباشرة إلى فريق المبيعات عبر واتساب أو البريد الإلكتروني</p>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inq-name" class="block text-sm font-bold text-stone-700 mb-1.5">الاسم الكامل / اسم الشركة</label>
+                  <input
+                    id="inq-name"
+                    type="text"
+                    required
+                    placeholder="مثال: محمد الأحمد"
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:border-dibo-crimson focus:ring-2 focus:ring-dibo-crimson/20 outline-none transition-all text-sm"
+                  />
+                </div>
+                <div>
+                  <label for="inq-phone" class="block text-sm font-bold text-stone-700 mb-1.5">رقم الهاتف للتواصل</label>
+                  <input
+                    id="inq-phone"
+                    type="tel"
+                    dir="ltr"
+                    required
+                    placeholder="+963 ..."
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:border-dibo-crimson focus:ring-2 focus:ring-dibo-crimson/20 outline-none transition-all text-sm text-right"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="inq-product" class="block text-sm font-bold text-stone-700 mb-1.5">المنتج المطلوب</label>
+                <select
+                  id="inq-product"
+                  class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:border-dibo-crimson focus:ring-2 focus:ring-dibo-crimson/20 outline-none transition-all text-sm font-medium"
+                >
+                  <option value="أرز بسمتي هندي غولدن (الذهبي 1121)">أرز بسمتي هندي غولدن (الذهبي 1121) – 1 كغ</option>
+                  <option value="أرز مصري فاخر (10 كغ)">أرز مصري فاخر – عبوة 10 كغ</option>
+                  <option value="تشكيلة الأرز الفاخر (إسباني / مصري / صيني)">تشكيلة الأرز الفاخر (إسباني • حبة مصرية • صيني)</option>
+                  <option value="زيت دوار الشمس النقي">زيت دوار الشمس النقي (Sun Flower Oil)</option>
+                  <option value="سمن نباتي نقي (1 كغ)">سمن نباتي نقي (Pure Vegetable Ghee) – 1 كغ</option>
+                  <option value="حبوب وبقوليات عالية الجودة">حبوب وبقوليات عالية الجودة (Grains and Legumes)</option>
+                  <option value="تشكيلة كاملة للمتاجر والموزعين">تشكيلة كاملة للمتاجر والموزعين</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="inq-message" class="block text-sm font-bold text-stone-700 mb-1.5">تفاصيل الطلب أو الكمية</label>
+                <textarea
+                  id="inq-message"
+                  rows="4"
+                  placeholder="اكتب الكمية المطلوبة أو المدينة أو أي ملاحظات إضافية..."
+                  class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:border-dibo-crimson focus:ring-2 focus:ring-dibo-crimson/20 outline-none transition-all text-sm resize-none"
+                ></textarea>
+              </div>
+
+              <div id="form-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
+
+              <button
+                type="submit"
+                class="w-full py-3.5 px-6 rounded-2xl bg-dibo-crimson hover:bg-dibo-crimsonDark text-white font-bold text-base shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2.5"
+              >
+                <span>إرسال الطلب عبر واتساب الشركة</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dibo-forest text-stone-200 pt-14 pb-8 border-t-4 border-dibo-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <img src="images/logo.png" alt="شعار شركة الديبو" class="h-16 w-auto bg-white/95 rounded-2xl p-1.5" />
+            <div>
+              <h3 class="font-display text-xl font-black text-white">شركة الديبو للصناعة والتجارة</h3>
+              <p class="text-xs font-bold text-dibo-goldLight">Al-Dibo Brand • Since 1990</p>
+            </div>
+          </div>
+          <p class="text-sm text-stone-300 leading-relaxed max-w-md">
+            كل الصحة .. كل الطعم. علامة غذائية سورية رائدة منذ عام 1990 في إنتاج وتعبئة الأرز الفاخر، زيت دوار الشمس النقي، السمن النباتي، والحبوب والبقوليات المعقمة.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-display font-extrabold text-white text-base">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#hero" class="hover:text-dibo-goldLight transition-colors">الرئيسية</a></li>
+            <li><a href="#about" class="hover:text-dibo-goldLight transition-colors">عن شركة الديبو</a></li>
+            <li><a href="#products" class="hover:text-dibo-goldLight transition-colors">كتالوج المنتجات</a></li>
+            <li><a href="#contact" class="hover:text-dibo-goldLight transition-colors">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-display font-extrabold text-white text-base">بيانات التواصل</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>سوريا - اللاذقية، المنطقة الصناعية الجديدة</li>
+            <li>
+              <a href="tel:+963932985555" dir="ltr" class="inline-block font-latin hover:text-dibo-goldLight transition-colors">
+                +963 932 985 555
+              </a>
+            </li>
+            <li>
+              <a href="mailto:aldebo.trade045@gmail.com" class="font-latin hover:text-dibo-goldLight transition-colors">
+                aldebo.trade045@gmail.com
+              </a>
+            </li>
+            <li class="flex items-center gap-3 pt-1">
+              <a
+                href="https://www.facebook.com/profile.php?id=100063736735954"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
+              >
+                Facebook
+              </a>
+              <a
+                href="https://www.instagram.com/aldibo1990?fbclid=IwY2xjawV88UVleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQzZHR3RlNhbG1jSzdCU05zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfsK5-M9SzpEMfE4GeLRwfKlzAddjD0yj9cbNVIezwfE510fm8QeQ8JF0rsA0_aem_9Fhvq9y-gSvPwxrKGKzLRg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
+              >
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-400">
+        <p>© 2026 شركة الديبو للصناعة والتجارة (Al-Dibo Brand). جميع الحقوق محفوظة.</p>
+        <p>معبأ بأحدث الآلات الإلكترونية ومصنّع وفق المواصفات القياسية السورية</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div
+    id="product-modal"
+    class="modal-backdrop hidden opacity-0 fixed inset-0 z-50 bg-stone-950/70 backdrop-blur-sm items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title-ar"
+  >
+    <div id="modal-panel" class="modal-panel scale-95 opacity-0 bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-stone-200">
+      <div class="grid md:grid-cols-12">
+        <!-- Modal Image -->
+        <div class="md:col-span-6 bg-stone-50 p-6 flex items-center justify-center border-b md:border-b-0 md:border-l border-stone-100">
+          <img id="modal-img" src="" alt="" class="max-h-80 w-auto object-contain rounded-xl" />
+        </div>
+
+        <!-- Modal Details -->
+        <div class="md:col-span-6 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2">
+                <span id="modal-category" class="text-xs font-bold px-2.5 py-1 rounded-md bg-dibo-forest/10 text-dibo-forest"></span>
+                <span id="modal-weight" class="text-xs font-bold px-2.5 py-1 rounded-md bg-amber-500/15 text-[#9B6E24]"></span>
+              </div>
+              <button
+                id="modal-close"
+                type="button"
+                aria-label="إغلاق النافذة"
+                class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+
+            <h3 id="modal-title-ar" class="font-display text-2xl font-black text-stone-900 leading-snug"></h3>
+            <p id="modal-title-en" class="text-xs font-bold text-stone-500 font-latin mt-1 mb-4" dir="ltr"></p>
+            <p id="modal-description" class="text-sm text-stone-600 leading-relaxed mb-5"></p>
+
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-500 mb-2.5">أبرز المواصفات</h4>
+            <ul id="modal-highlights" class="space-y-2 mb-6"></ul>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-stone-100">
+            <a
+              id="modal-whatsapp-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-dibo-crimson hover:bg-dibo-crimsonDark text-white text-sm font-bold transition-colors"
+            >
+              <span>اطلب عبر واتساب</span>
+            </a>
+            <a
+              id="modal-email-link"
+              href="#"
+              class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-stone-100 hover:bg-dibo-forest text-stone-800 hover:text-white text-sm font-bold transition-colors"
+            >
+              <span>مراسلة بالإيميل</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reel Video Player Modal -->
+  <div
+    id="reel-modal"
+    class="modal-backdrop hidden opacity-0 fixed inset-0 z-50 bg-stone-950/85 backdrop-blur-md items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="reel-modal-title"
+  >
+    <div id="reel-modal-panel" class="modal-panel scale-95 opacity-0 relative w-full max-w-[430px] bg-stone-900 rounded-3xl overflow-hidden shadow-2xl border border-dibo-gold/40">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-3 px-4 py-3 bg-stone-950/90 border-b border-white/10">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <img src="images/logo.png" alt="Al-Dibo" class="w-8 h-8 rounded-lg bg-white p-0.5 object-contain shrink-0" />
+          <div class="min-w-0">
+            <p class="text-xs font-extrabold text-white truncate" id="reel-modal-title">ريلز شركة الديبو</p>
+            <p class="text-[11px] text-dibo-goldLight truncate" id="reel-modal-stats"></p>
+          </div>
+        </div>
+        <button
+          id="reel-modal-close"
+          type="button"
+          aria-label="إغلاق الفيديو"
+          class="w-9 h-9 rounded-full bg-white/10 hover:bg-dibo-crimson text-white flex items-center justify-center transition-colors shrink-0 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- 9:16 Embed Container -->
+      <div class="relative aspect-[9/16] max-h-[68vh] w-full bg-black flex items-center justify-center">
+        <div id="reel-loader" class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-stone-300 pointer-events-none">
+          <div class="w-10 h-10 rounded-full border-[3px] border-white/20 border-t-dibo-goldLight animate-spin"></div>
+          <span class="text-xs font-bold">جاري تحميل الفيديو من فيسبوك...</span>
+        </div>
+        <iframe
+          id="reel-iframe"
+          src=""
+          title="مشغل ريلز شركة الديبو"
+          class="relative z-10 w-full h-full border-0"
+          allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+          allowfullscreen="true"
+        ></iframe>
+      </div>
+
+      <!-- Footer Controls -->
+      <div class="px-4 py-3 bg-stone-950/95 border-t border-white/10 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5">
+          <button
+            type="button"
+            data-reel-nav="prev"
+            aria-label="الريلز السابق"
+            class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+            <span>السابق</span>
+          </button>
+          <button
+            type="button"
+            data-reel-nav="next"
+            aria-label="الريلز التالي"
+            class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors cursor-pointer"
+          >
+            <span>التالي</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+        </div>
+
+        <a
+          id="reel-external-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#1877F2] hover:bg-[#1465CE] text-white text-xs font-bold transition-colors"
+        >
+          <span>فتح في فيسبوك</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a
+    href="https://wa.me/963932985555"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="تواصل معنا عبر واتساب"
+    class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-sm shadow-xl hover:shadow-2xl transition-all hover:-translate-y-0.5"
+  >
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.42zM12.07 21.84h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.94 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z" />
+    </svg>
+    <span class="hidden sm:inline">تواصل واتساب</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
